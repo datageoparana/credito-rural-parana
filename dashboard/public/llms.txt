@@ -22,5 +22,5 @@
 - BCB/SICOR (Banco Central do Brasil — Sistema de Operações do Crédito Rural) Paraná dashboard — Crédito Rural Paraná
 
 ## Optional
-- [Sitemap](https://avnergomes.github.io/credito-rural-parana/sitemap.xml)
+- [Sitemap](https://datageoparana.github.io/credito-rural-parana/sitemap.xml)
 - [Parent hub: DataGeo Paraná](https://datageoparana.github.io/)

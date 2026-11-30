@@ -2,7 +2,7 @@
 
 Dashboard interativo de crédito rural do estado do Paraná, cobrindo o período de 2013 a 2026 com dados do SICOR/BCB. Permite explorar o volume de contratos, área financiada, distribuição por gênero, finalidade, programa e produto agropecuário, além de previsões de tendência via XGBoost.
 
-**🔗 [Acessar](https://avnergomes.github.io/credito-rural-parana/)**
+**🔗 [Acessar](https://datageoparana.github.io/credito-rural-parana/)**
 
 Parte do ecossistema **[Datageo Paraná](https://datageoparana.github.io)**.
 
@@ -123,7 +123,7 @@ credito-rural-parana/
 
 ```bash
 # Clonar o repositório
-git clone https://github.com/avnergomes/credito-rural-parana.git
+git clone https://github.com/datageoparana/credito-rural-parana.git
 cd credito-rural-parana/dashboard
 
 # Instalar dependências
